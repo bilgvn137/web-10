@@ -1,1 +1,31 @@
-  <!-- Write your code here -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        height: 100vh;
+      }
+      .dIvv {
+        display: flex;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="dIvv">
+      <button id="btn">❤️Like</button>
+      <p id="count">0</p>
+    </div>
+    <script>
+      let btn = document.getElementById("btn");
+      let count = document.getElementById("count");
+      let i = 0;
+      btn.addEventListener("click", () => {
+        i = i + 1;
+        count.textContent = i;
+      });
+    </script>
+  </body>
+</html>
